@@ -28,6 +28,7 @@
 |JSON as primary encoding|XML as primary encoding|
 |Constrained to specific geometry query types|Any CRS|
 
+
 Further OGC API - EDR comparison at https://docs.ogc.org/is/19-086r6/19-086r6.html#_2f862fbe-360f-4cfe-9784-a684f7a4027b
 
 
@@ -41,3 +42,4 @@ Further OGC API - EDR comparison at https://docs.ogc.org/is/19-086r6/19-086r6.ht
 |JSON as primary encoding|XML as primary encoding|
 |Supports map tiles, tiled vector data (e.g. Mapbox Vector Tiles), and tiled coverage data|Only supports map tiles|
 |FeatureInfo capability not available in Part 1|Supports FeatureInfo capability|
+
