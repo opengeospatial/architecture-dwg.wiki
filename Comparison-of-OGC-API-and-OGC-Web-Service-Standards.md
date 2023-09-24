@@ -30,3 +30,14 @@
 
 Further OGC API - EDR comparison at https://docs.ogc.org/is/19-086r6/19-086r6.html#_2f862fbe-360f-4cfe-9784-a684f7a4027b
 
+
+## OGC API - Tiles
+
+| OGC API - Tiles 1.0.0 | WMTS 1.0.0  |
+|---|---|
+|Modular|One standard for everything|
+|Consistent with Web architecture|RPC with HTTP as a tunnel, HTTPS not officially supported|
+|Reuse web standards where possible (mainly IETF, OAI)|OGC-specific capabilities, exception codes, etc.|
+|JSON as primary encoding|XML as primary encoding|
+|Supports map tiles, tiled vector data (e.g. Mapbox Vector Tiles), and tiled coverage data|Only supports map tiles|
+|FeatureInfo capability not available in Part 1|Supports FeatureInfo capability|
